@@ -14,31 +14,29 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Casa Coco | Restaurante Caribeño en Sosúa, República Dominicana",
+  title: "Nona's Grill & Kitchen | Restaurante Grill en Sosúa, RD",
   description:
-    "Descubre los sabores auténticos del Caribe en Casa Coco, Sosúa. Gastronomía dominicana, mariscos frescos y cócteles tropicales en un ambiente tropical. ¡Reserva tu mesa ahora!",
+    "Cortes premium, hamburguesas artesanales y cocina al fuego en Sosúa, República Dominicana. El mejor grill & kitchen de la zona. ¡Reserva tu mesa!",
   keywords: [
-    "Casa Coco",
+    "Nona's Grill",
     "restaurante Sosúa",
-    "comida dominicana",
+    "grill restaurante",
+    "hamburguesas gourmet",
+    "steaks",
+    "parrilla",
     "República Dominicana",
-    "mariscos frescos",
-    "sancocho",
-    "cocina caribeña",
-    "bar tropical",
-    "piña colada",
-    "mama juana",
-    "Sosúa restaurant",
+    "cortes premium",
+    "BBQ",
   ],
-  authors: [{ name: "Casa Coco Restaurante" }],
+  authors: [{ name: "Nona's Grill & Kitchen" }],
   icons: {
-    icon: "/images/logo-coco.png",
+    icon: "/images/logo-grill.png",
   },
   openGraph: {
-    title: "Casa Coco | Restaurante Caribeño en Sosúa",
+    title: "Nona's Grill & Kitchen | Restaurante Grill en Sosúa",
     description:
-      "Sabor caribeño auténtico. Gastronomía dominicana, mariscos frescos y cócteles tropicales en el corazón de Sosúa.",
-    siteName: "Casa Coco Restaurante",
+      "Donde el fuego conoce el sabor. Cortes premium, hamburguesas artesanales y cocina al fuego en el corazón de Sosúa.",
+    siteName: "Nona's Grill & Kitchen",
     type: "website",
   },
 };

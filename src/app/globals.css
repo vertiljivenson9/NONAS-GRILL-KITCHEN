@@ -42,10 +42,11 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  --color-warm-gold: #D4A574;
-  --color-deep-burgundy: #8B2252;
-  --color-cream: #FFF8F0;
-  --color-dark: #1a1a1a;
+  --color-tropical-green: #2D6A4F;
+  --color-tropical-dark: #0C2F1F;
+  --color-tropical-gold: #E9C46A;
+  --color-tropical-coral: #E76F51;
+  --color-cream: #FFFBF0;
   --color-whatsapp: #25D366;
 }
 

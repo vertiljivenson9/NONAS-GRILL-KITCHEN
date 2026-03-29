@@ -14,31 +14,31 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Dolci e Sapori Cake & Kitchen | Restaurante Italiano en Sosúa",
+  title: "Casa Coco | Restaurante Caribeño en Sosúa, República Dominicana",
   description:
-    "Descubre los sabores italianos con alma caribeña en Sosúa, República Dominicana. Pasteles artesanales, cocina italiana auténtica y un ambiente acogedor. ¡Reserva tu mesa ahora!",
+    "Descubre los sabores auténticos del Caribe en Casa Coco, Sosúa. Gastronomía dominicana, mariscos frescos y cócteles tropicales en un ambiente tropical. ¡Reserva tu mesa ahora!",
   keywords: [
-    "Dolci e Sapori",
-    "restaurante italiano",
-    "Sosúa",
+    "Casa Coco",
+    "restaurante Sosúa",
+    "comida dominicana",
     "República Dominicana",
-    "cake shop",
-    "pastelería",
-    "cocina italiana",
-    "cannoli",
-    "tiramisu",
-    "pasta",
-    "desayuno",
+    "mariscos frescos",
+    "sancocho",
+    "cocina caribeña",
+    "bar tropical",
+    "piña colada",
+    "mama juana",
+    "Sosúa restaurant",
   ],
-  authors: [{ name: "Dolci e Sapori Cake & Kitchen" }],
+  authors: [{ name: "Casa Coco Restaurante" }],
   icons: {
-    icon: "/images/logo-restaurant.png",
+    icon: "/images/logo-coco.png",
   },
   openGraph: {
-    title: "Dolci e Sapori Cake & Kitchen | Restaurante Italiano en Sosúa",
+    title: "Casa Coco | Restaurante Caribeño en Sosúa",
     description:
-      "Sabores italianos con alma caribeña. Pasteles artesanales, cocina italiana auténtica en el corazón de Sosúa.",
-    siteName: "Dolci e Sapori Cake & Kitchen",
+      "Sabor caribeño auténtico. Gastronomía dominicana, mariscos frescos y cócteles tropicales en el corazón de Sosúa.",
+    siteName: "Casa Coco Restaurante",
     type: "website",
   },
 };
